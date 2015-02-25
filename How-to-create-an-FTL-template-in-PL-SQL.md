@@ -23,7 +23,7 @@ end;
 
 You must use only `false` or `null` explicit conditions in order to let FTLDB recognize such templates.
 
-In order to reference to an anonymous template you must specify its host object as a valid Oracle name matching the `[schema.]objname[@dblink]` pattern (including synonyms), e.g. `my_templ` or `scott.templ@lnk2db`.
+In order to make reference to an anonymous template you must specify its host object as a valid Oracle name matching the `[schema.]objname[@dblink]` pattern (including synonyms), e.g. `my_templ` or `scott.templ@lnk2db`.
 
 FTLDB seeks anonymous templates in object bodies greedily, so the following package contains not what you might expect:
 ```
@@ -64,7 +64,7 @@ $end
 end;
 ```
 
-In order to reference to a named template you must specify its host object and section as a name matching the `[schema.]objname%secname[@dblink]` pattern, e.g. e.g. `my_package%templ1` or `scott.my_package%templ1@lnk2db`. 
+In order to make reference to a named template you must specify its host object and section as a name matching the `[schema.]objname%secname[@dblink]` pattern, e.g. `my_package%templ1` or `scott.my_package%templ1@lnk2db`. 
 
 The search of a named section is lazy.
 
