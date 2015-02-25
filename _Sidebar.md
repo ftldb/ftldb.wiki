@@ -1,0 +1,1 @@
+[create a template](How-to-create-an-FTL-template-in-PL-SQL)
