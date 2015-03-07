@@ -44,6 +44,6 @@ java -cp * ftldb.CommandLine tab_templ.ftl "my_tab" "false"
 
 In order to include a parameterized template use the `include` macro from the `standard.ftl`:
 ```
-<#import "standard.ftl">
-<@include "mytempl.ftl", ['arg1', 'arg2', 'arg3'] />
+<#import "standard.ftl" as std>
+<@std.include "mytempl.ftl", ['arg1', 'arg2', 'arg3'] />
 ```
