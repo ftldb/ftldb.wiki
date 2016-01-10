@@ -29,10 +29,10 @@ create table t${x} (
   a number,
   b number
 )
-</>
+${"/"}
 
 comment on table t${x} is 'My table'
-</>
+${"/"}
 $end
 end;
 /
@@ -43,6 +43,6 @@ end;
 /
 ```
 
-Note that statements are separated by `</>`.
+Note that statements are separated by `${"/"}`.
 
 Explore the `ftldb_api` package to learn all the possible options.
